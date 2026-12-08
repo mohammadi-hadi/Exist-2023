@@ -25,7 +25,7 @@
 
 ## Abstract
 
-The EXIST 2023 shared task targets the identification and categorization of sexism in English and Spanish tweets across three subtasks: binary sexism identification, source-intention classification (direct, reported, or judgemental), and multi-label sexism categorization. Our approach combines three multilingual transformer encoders — BERT, XLM-RoBERTa, and DistilBERT — with a voting ensemble, on top of text preprocessing, data augmentation, and class-imbalance handling. As reported in the paper, the system performed best on English, and combining the outputs of multiple models via voting improved robustness. Detailed results on the official EXIST 2023 test set are reported in the [paper](https://ceur-ws.org/Vol-3497/paper-085.pdf).
+The EXIST 2023 shared task targets the identification and categorization of sexism in English and Spanish tweets across three subtasks: binary sexism identification, source-intention classification (direct, reported, or judgemental), and multi-label sexism categorization. Our approach combines three multilingual transformer encoders (BERT, XLM-RoBERTa and DistilBERT) with a voting ensemble, on top of text preprocessing, data augmentation, and class-imbalance handling. The system did best on English. Its best official result was 3rd place on Task 3 (sexism categorization), hard-soft evaluation, English (ICM-Soft Norm 0.6745; Table 2 of the [paper](https://ceur-ws.org/Vol-3497/paper-085.pdf)).
 
 ## Citation
 
