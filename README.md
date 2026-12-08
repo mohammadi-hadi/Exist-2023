@@ -50,9 +50,9 @@ If you use this code, please cite:
 
 This repository contains the code of the M&S NLP team (Utrecht University) for the **EXIST 2023 shared task** at CLEF 2023, which targets the identification and categorization of sexism in English and Spanish tweets:
 
-- **Task 1 — Sexism identification**: binary classification (sexist vs. non-sexist)
-- **Task 2 — Source intention**: direct, reported, or judgemental
-- **Task 3 — Sexism categorization**: multi-label classification over sexism categories
+- **Task 1 (sexism identification)**: binary classification (sexist vs. non-sexist)
+- **Task 2 (source intention)**: direct, reported, or judgemental
+- **Task 3 (sexism categorization)**: multi-label classification over sexism categories
 
 ## Methods
 
@@ -94,17 +94,17 @@ The **EXIST 2023 dataset** (English and Spanish tweets with hard and soft labels
 
 ## Related Work
 
-- [Sexism-Detection-in-Social-Media](https://github.com/mohammadi-hadi/Sexism-Detection-in-Social-Media) — mirror of this repository (identical notebook)
-- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection) — transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
-- [MAP-PO](https://github.com/mohammadi-hadi/MAP-PO) — behavioral cluster-driven multi-agent preference optimization for sexism detection (EXIST 2024)
+- [Sexism-Detection-in-Social-Media](https://github.com/mohammadi-hadi/Sexism-Detection-in-Social-Media): mirror of this repository (identical notebook)
+- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection): transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
+- [MAP-PO](https://github.com/mohammadi-hadi/MAP-PO): behavioral cluster-driven multi-agent preference optimization for sexism detection (EXIST 2024)
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License (see [LICENSE](LICENSE)).
 
 ## Contact
 
-- **Hadi Mohammadi** — Utrecht University
+- **Hadi Mohammadi**, Utrecht University
 - Website: [mohammadi.cv](https://mohammadi.cv)
 
 ## Acknowledgments
